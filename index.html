@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amor</title>
+    <style>
+        body {
+            background-color: #df00ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .card {
+            background-color: #fff5e6;
+            padding: 30px;
+            border-radius: 40px;
+            width: 85%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        /* TEXTO SUPERIOR */
+        .texto-superior {
+            color: #7a5c31;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .footer-arriba {
+            color: #d4af37;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        /* IMAGEN */
+        .imagen-arbol {
+            width: 80%;
+            max-width: 220px;
+            height: auto;
+            margin-bottom: 30px;
+        }
+        /* CONTADOR ABAJO IZQUIERDA */
+        .contenedor-inferior {
+            width: 100%;
+            text-align: left;
+            margin-top: 10px;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #7a5c31;
+            margin-bottom: 15px;
+        }
+        .texto-inicio {
+            color: #7a5c31;
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+        #contador {
+            font-weight: bold;
+            font-size: 1.3rem;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="texto-superior">
+            <p>Flores Amarillas para el amor de mi vida:</p>
+            <p>Si pudiera elegir un lugar seguro, sería a tu lado.</p>
+            <p><i>"Cuanto más tiempo estoy contigo más te amo"</i></p>
+        </div>
+
+        <div class="footer-arriba">— I Love You! —</div>
+
+        <img src="arbol.png" alt="Árbol Corazón" class="imagen-arbol">
+
+        <div class="contenedor-inferior">
+            <hr>
+            <div class="texto-inicio">Mi amor por ti comenzo hace...</div>
+            <div id="contador">
+                3652d 15h 47m 34s
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
